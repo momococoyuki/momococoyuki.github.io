@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inséparables – Mahjong de mots | Jeu gratuit sur iPhone</title>
+<meta name="description" content="Un mahjong relaxant… avec des mots ! Trouve les paires de mots inséparables. 150 niveaux, un défi chaque jour, et un mode Duo pour jouer à deux. Gratuit sur iPhone.">
+<meta name="apple-itunes-app" content="app-id=6839378703">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inséparables – Mahjong de mots">
+<meta property="og:description" content="Un mahjong relaxant… avec des mots ! Gratuit sur iPhone.">
+<meta property="og:image" content="https://momococoyuki.github.io/inseparables/img/icone.png">
+<meta property="og:url" content="https://momococoyuki.github.io/inseparables/jouer.html">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" href="/inseparables/img/icone.png">
+<style>
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;src:url("/fonts/AtkinsonHyperlegible-Bold.ttf") format("truetype");font-display:swap}
+:root{--marine:#14213D;--or:#D4A24C;--ivoire:#FAF6EC;--turquoise:#0F7C73;--duo:#2563C9}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Atkinson Hyperlegible","Segoe UI",Helvetica,Arial,sans-serif;background:var(--marine);color:var(--ivoire);line-height:1.5;-webkit-font-smoothing:antialiased}
+.haut{max-width:34rem;margin:0 auto;padding:2.5rem 1.25rem 1.5rem;text-align:center}
+.icone{width:116px;height:116px;border-radius:26px;box-shadow:0 12px 30px rgba(0,0,0,.45);display:block;margin:0 auto 1.25rem}
+h1{font-size:2.2rem;line-height:1.1;margin:0 0 .35rem;color:#fff;letter-spacing:.01em}
+h1 span{display:block;font-size:1.15rem;color:var(--or);font-weight:700;margin-top:.35rem;letter-spacing:.02em}
+.accroche{font-size:1.15rem;margin:1rem auto 1.6rem;max-width:26rem;color:#e9e3d3}
+.bouton{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;background:#000;color:#fff;text-decoration:none;font-weight:700;font-size:1.2rem;padding:1rem 1.8rem;border-radius:16px;border:2px solid rgba(255,255,255,.85);box-shadow:0 8px 22px rgba(0,0,0,.35);min-width:17rem}
+.bouton:active{transform:scale(.98)}
+.bouton small{display:block;font-size:.75rem;font-weight:600;opacity:.85;text-align:left;line-height:1.1}
+.bouton b{display:block;font-size:1.25rem;line-height:1.1;text-align:left}
+.prix{font-size:.9rem;color:#cfc8b6;margin:.8rem 0 0}
+.captures{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.25rem 1.25rem 1.75rem;max-width:56rem;margin:0 auto;-webkit-overflow-scrolling:touch}
+.captures figure{margin:0;flex:0 0 auto;scroll-snap-align:center;text-align:center}
+.captures img{height:430px;width:auto;border-radius:22px;border:3px solid var(--or);background:var(--ivoire);display:block}
+.captures figcaption{font-size:.95rem;margin-top:.5rem;color:#e9e3d3}
+.points{background:var(--ivoire);color:var(--marine)}
+.points ul{list-style:none;max-width:34rem;margin:0 auto;padding:2rem 1.25rem 1rem}
+.points li{display:flex;gap:.9rem;align-items:flex-start;margin-bottom:1.1rem;font-size:1.05rem}
+.points li i{font-style:normal;flex:0 0 2.4rem;height:2.4rem;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:#fff}
+.points strong{display:block;font-size:1.1rem}
+.bas{background:var(--ivoire);color:var(--marine);text-align:center;padding:.5rem 1.25rem 2.5rem}
+.bas .bouton{border-color:#000}
+footer{background:var(--ivoire);color:#5a6170;text-align:center;font-size:.85rem;padding:1rem 1.25rem 2rem;border-top:1px solid #e5dcc6}
+footer a{color:#5a6170;margin:0 .45rem;white-space:nowrap}
+@media (min-width:700px){.captures{justify-content:center}}
+</style>
+</head>
+<body>
+
+<header class="haut">
+  <img class="icone" src="/inseparables/img/icone.png" alt="Icône du jeu Inséparables" width="116" height="116">
+  <h1>Inséparables<span>Le mahjong de mots</span></h1>
+  <p class="accroche">Un mahjong relaxant… avec des mots&nbsp;! Retrouve les paires de mots qui vont ensemble et évite les pièges.</p>
+  <a class="bouton" href="https://apps.apple.com/fr/app/id6839378703" id="telecharger">
+    <span><small>Télécharger dans</small><b>l’App Store</b></span>
+  </a>
+  <p class="prix">Gratuit · iPhone · achats intégrés facultatifs</p>
+</header>
+
+<section class="captures" aria-label="Captures du jeu">
+  <figure><img src="/inseparables/img/capture-solo.jpg" alt="Un plateau du mode Solo avec des tuiles de mots" loading="eager"><figcaption>150 niveaux en Solo</figcaption></figure>
+  <figure><img src="/inseparables/img/capture-duo.jpg" alt="Une partie du mode Duo, chacun son tour" loading="lazy"><figcaption>Le Duo, à deux</figcaption></figure>
+  <figure><img src="/inseparables/img/capture-bravo.jpg" alt="Écran de victoire avec trois étoiles" loading="lazy"><figcaption>Vide le plateau&nbsp;!</figcaption></figure>
+</section>
+
+<section class="points">
+  <ul>
+    <li><i style="background:var(--turquoise)">🧩</i><span><strong>Des centaines de paires</strong>Cochon et d’Inde, charrue et bœufs… plus de 1&nbsp;100 paires de mots, et des pièges pour te faire hésiter.</span></li>
+    <li><i style="background:#E07A5F">📅</i><span><strong>Un défi chaque jour</strong>Un nouveau plateau tous les jours, et ta série à garder.</span></li>
+    <li><i style="background:var(--duo)">👥</i><span><strong>Joue à deux</strong>Sur le même téléphone ou à distance, chacun son tour.</span></li>
+    <li><i style="background:var(--or)">🇫🇷</i><span><strong>Le Tour de France</strong>150 niveaux à travers les régions, avec une carte postale à gagner.</span></li>
+  </ul>
+</section>
+
+<section class="bas">
+  <a class="bouton" href="https://apps.apple.com/fr/app/id6839378703">
+    <span><small>Télécharger dans</small><b>l’App Store</b></span>
+  </a>
+</section>
+
+<footer>
+  <a href="/inseparables/aide.html">Aide et contact</a>
+  <a href="/inseparables/confidentialite.html">Confidentialité</a>
+  <a href="/inseparables/mentions-legales.html">Mentions légales</a>
+  <a href="/inseparables/conditions-abonnement.html">Conditions</a>
+</footer>
+
+</body>
+</html>
